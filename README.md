@@ -1,6 +1,6 @@
 # Progama-ao_Orientada_a_Objetos_Po
 
-codigo em java
+## codigo em java
 
 import java.util.Scanner;
 
@@ -49,3 +49,72 @@ public class Aula {
             scanner.close();
         }
     }
+
+
+### codigo do professor 
+
+import java.util.Scanner;
+
+public class Exercicio {
+    public static void main(String[] args) {
+        Scanner teclado = new Scanner(System.in);
+
+        int num;
+        int max = 0;
+        int min = 999999;
+        int soma = 0;
+        System.out.println("digite na sequencia 5 numeros(inteiros, maior que zero");
+        for (int i = 0; i < 3; i++) {
+            System.out.println("leitura: ");
+            num = teclado.nextInt();
+            if (num > max) {
+                max = num;
+            }
+
+            if (num < min) {
+                min = num;
+            }
+
+            soma = soma + num;
+        }
+            float media = soma/3;
+            System.out.println("Maior numero: " + max);
+            System.out.println("Menor numero: " + min);
+            System.out.println("Media: " + media);
+
+    }
+
+}
+
+
+## codigo professor pessoa
+
+class Pessoa{
+    String nome;
+    int idade;
+    public void adicionandoInfo(String n, int id){
+        this.nome = n;
+        this.idade = id;
+    }
+    public void mostreInfo(){
+        System.out.println("nome: ," +this.nome+ ",idade:" +this.idade);
+
+
+    }
+
+}
+
+
+public class Exe2 {
+    public static void main(String[] args) {
+        Pessoa p1 = new Pessoa();
+        p1.adicionandoInfo("João",22);
+
+        Pessoa p2 = new Pessoa();
+        p2.adicionandoInfo("Jose", 33);
+
+        p1.mostreInfo();
+        p2.mostreInfo();
+    }
+}
+
